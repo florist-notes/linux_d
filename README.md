@@ -1,8 +1,10 @@
+
+
 # Linux_d : Linux and little notes here and there :))
 
 <center><img src="img/tux.png" width=20%></center>
 
-`$ chmod +x linux.sh `
+`$ chmod +x linux.sh && ./linux.sh`
 
 ```
 $ echo " * 🌸 * * * * * * * * * * * * * * * * * * * * 🌸 * * * * * * * * *   "
@@ -41,4 +43,3 @@ my systems notes for quick reference:
 - System / Kernel Profiling of DNN - [NVIDIA NSIGHTS](./sysdesign/NSIGHTS.MD).
 - System Design and Architecture - [Sysdesign Experiments](sysdesign/README.MD). 
 - Scalable Machine Learning - [[ ScaleML & EdgeAI_Accelerators ](https://github.com/florist-notes/iisc_research)]@IISc
-
